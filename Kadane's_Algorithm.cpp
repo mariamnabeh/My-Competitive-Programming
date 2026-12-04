@@ -151,10 +151,7 @@ for(auto x:divisors){
     cout<<n<<el;
 }
     
-}
 
-
-}
 
 
 
