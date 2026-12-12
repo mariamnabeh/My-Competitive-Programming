@@ -68,7 +68,7 @@ int main() {
     cin.tie(NULL);
 
     ll n, m;
-    if (!(cin >> n >> m)) return 0;
+    if cin >> n >> m;
 
     while (m--) {
         int u, v;
