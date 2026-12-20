@@ -21,20 +21,22 @@ void Remy() {
     
 ll n; cin>>n;
 
-for(int i=0;i<n;i++){
+/*for(int i=0;i<n;i++){
     for(int j=0;j<n;j++){
         cout << (i ^ j) << " ";
     }
     cout << el;
 }
 
+*/
 
+vector<vector<ll>>a(n,vector<ll>(n)); 
+ set<ll> s;
 
- /*set<ll> s;
 
 for(int i=0;i<n;i++){
         for(int j=0;j<n;j++){
-             set<ll> s;
+       s.clear();
 for(int k=0;k<i;k++)
     s.insert(a[k][j]);
 
@@ -57,7 +59,7 @@ for(int i=0;i<n;i++){
     cout<<el;
 }
 //cout<<el;
-*/
+
 
 }
 
