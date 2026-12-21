@@ -68,11 +68,19 @@ if(root->value<v){
 
 // max&min
 
+int minvalue(tnode<t>*root){
 
+returnif(root->l==null){
+        return root->v;
+    } minvalue(root->l);
+}
 
-
-
-
+int maxv(tnode<t>*root){
+    if(root->r==null){
+        return root->v;
+    }
+    return macv(root->r);
+}
 
 
 //Deletion in BST
@@ -84,18 +92,40 @@ if(root->value<v){
 
 
 //Breadth-First Traversing
+void bfs(){
+    queue<tnode<t>*>q;
+    q.enqueue(root);
+
+
+
+}
+
+
 
 
 //Depth-First Traversing (In-Order)
+void inorder(tnode<t>*root){
+inorder(root->l);
+cout<<root;
+inorder(root->r);
 
+}
 
 
 //Depth-First Traversing (Post-Order)
 
+void postorderr(tnode<t>*root){
+    postorder(root->l);
+    postorder(root->r);
+    cout<<root->v;
 
+
+}
 //Depth-First Traversing (Pre-Order)
 
+void preorder(tnode<t>root){
 
+}
 
 
 

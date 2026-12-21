@@ -10,20 +10,32 @@ const double PI = acos(-1.0);
 const double EPS = 1e-9;
 #define el endl
 #define M_NABEH return 0;
- 
- 
-
-
 
 
 //وَأَنَّ سَعْيَهُ سَوْفَ يُرَى
 void Remy() {
+  ll n, k; cin>>n>>k;
+  string s; cin>>s;  
+ll l=0, r=n-1;
+while(l<=r){
+    ll mid=l+(r-l)/2; string ans=" ";
+    string maxx=" ";
+    for(int i=0;i<k;i++){
+    while(ans.size()!=k)
+    if(ans[i]==ans[i-1]){
+        maxx=ans;
+        ans=0;
+        return;
+    }
+
     
-
-
-
-
+    }
     
+}
+
+
+
+
 }
 
 
